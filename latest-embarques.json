@@ -1,6 +1,6 @@
 {
-  "sha256": "eb099c210df7b69341488840827cbbad6f191ee4cf012e02f3f241f06c98b252",
-  "publishedAt": "2026-11-26T21:39:40.0520084Z",
-  "version": "0.1.24",
-  "installerUrl": "https://github.com/Recicle-Metales/erp-recicle-releases/releases/download/embarques-v0.1.24/ERP-Recicle-Embarques-Setup-0.1.24.exe"
+  "installerUrl": "https://github.com/Recicle-Metales/erp-recicle-releases/releases/download/embarques-v0.1.25/ERP-Recicle-Embarques-Setup-0.1.25.exe",
+  "version": "0.1.25",
+  "publishedAt": "2026-12-03T15:01:45.0352526Z",
+  "sha256": "eb1c07ab4ebdc2f3e2718518e2301cbc47bae5b73c34a2f7264ffe31b1b0aa7e"
 }
