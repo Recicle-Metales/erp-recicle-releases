@@ -1,6 +1,6 @@
 {
-  "version": "0.20.16",
-  "publishedAt": "2026-12-03T15:10:35.5215757Z",
-  "installerUrl": "https://github.com/Recicle-Metales/erp-recicle-releases/releases/download/v0.20.16/ERP-Recicle-Setup-0.20.16.exe",
-  "sha256": "ff6b6c822064ad58f02b0671d332f5d9b622b22bc97d685e5fc5800847ed984b"
+  "installerUrl": "https://github.com/Recicle-Metales/erp-recicle-releases/releases/download/v0.20.17/ERP-Recicle-Setup-0.20.17.exe",
+  "sha256": "6dd20405a432cca4fd81589d99b084b63eb5fa0c27afe3e43ce03e6f45372b30",
+  "publishedAt": "2026-12-04T17:36:58.3321182Z",
+  "version": "0.20.17"
 }
