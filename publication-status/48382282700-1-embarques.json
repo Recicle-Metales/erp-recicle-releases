@@ -1,0 +1,9 @@
+{
+  "request_id": "48382282700-1-embarques",
+  "edition": "Embarques",
+  "version": "0.1.32",
+  "bundle_sha256": "4bc0b87687d0e1e92bc3653b40af55c2a8677e63f8ce837c3b641bdb2d0145d1",
+  "verify_only": false,
+  "status": "failure",
+  "run_url": "https://github.com/Recicle-Metales/erp-recicle-releases/actions/runs/48395189740"
+}
