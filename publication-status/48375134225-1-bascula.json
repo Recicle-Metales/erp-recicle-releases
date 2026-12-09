@@ -1,0 +1,9 @@
+{
+  "request_id": "48375134225-1-bascula",
+  "edition": "Bascula",
+  "version": "0.20.21",
+  "bundle_sha256": "c0c822df4327283d868aaae75fd10d5fb31f6a00004c035463423cf19ce750a4",
+  "verify_only": false,
+  "status": "success",
+  "run_url": "https://github.com/Recicle-Metales/erp-recicle-releases/actions/runs/48378358670"
+}
